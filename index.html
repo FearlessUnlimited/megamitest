@@ -257,7 +257,7 @@ textarea { width: 100%; resize: vertical; min-height: 60px; }
 
 footer.site { border-top: 1px solid var(--line); padding-block: 32px 120px; color: var(--muted); font-size: 13px; }
 footer.site .wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; justify-content: space-between; align-items: center; }
-footer.site img { height: 40px; width: auto; }
+footer.site img:not(.fu) { height: 40px; width: auto; }
 
 /* Pedido */
 .cartbar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; padding: 10px var(--gutter) calc(10px + env(safe-area-inset-bottom, 0px)); background: color-mix(in srgb, var(--ink) 90%, transparent); backdrop-filter: blur(10px); border-top: 1px solid var(--line); transform: translateY(110%); transition: transform .25s; }
@@ -427,11 +427,11 @@ body:has(#drawer:not([hidden])) .toast { bottom: auto; top: 76px; }
 </head>
 <body>
 
-<div class="pitch"><div class="wrap"><span class="brand">Propuesta de <img src="img/fearless-unlimited.png" alt="" width="18" height="18"> <b>Fearless Unlimited</b> para Megami Sushi.</span><a href="propuesta.html">Ver qué hicimos y por qué →</a></div></div>
+<div class="pitch"><div class="wrap"><span class="brand">Propuesta de <img src="img/fawla.svg" alt="" width="18" height="18"> <b>Fawla</b> para Megami Sushi.</span><a href="propuesta.html">Ver qué hicimos y por qué →</a></div></div>
 
 <header class="top">
   <div class="wrap">
-    <a class="fu-nav" href="negocio.html" aria-label="Plan de negocio de Fearless Unlimited"><img src="img/fearless-unlimited.png" alt="" width="22" height="22"><span>Plan de negocio</span></a>
+    <a class="fu-nav" href="negocio.html" aria-label="Plan de negocio de Fawla"><img src="img/fawla.svg" alt="" width="22" height="22"><span>Plan de negocio</span></a>
     <img src="img/logo.png" alt="Megami Sushi" class="photo">
     <span class="status" id="status"><span id="statusText">Revisando horario…</span></span>
     <span class="spacer"></span>
@@ -590,7 +590,7 @@ body:has(#drawer:not([hidden])) .toast { bottom: auto; top: 76px; }
 <footer class="site">
   <div class="wrap">
     <img src="img/logo.png" alt="Megami Sushi" class="photo">
-    <p>Propuesta de diseño para Megami Sushi, por <img class="fu" src="img/fearless-unlimited.png" alt="" width="16" height="16"> <b>Fearless Unlimited</b>. Precios según la carta publicada en Instagram; el local confirma el total al responder. <a href="propuesta.html" style="color:var(--shu-hi)">Ver la propuesta completa</a></p>
+    <p>Propuesta de diseño para Megami Sushi, por <img class="fu" src="img/fawla.svg" alt="" width="16" height="16"> <b>Fawla</b>. Precios según la carta publicada en Instagram; el local confirma el total al responder. <a href="propuesta.html" style="color:var(--shu-hi)">Ver la propuesta completa</a></p>
   </div>
 </footer>
 

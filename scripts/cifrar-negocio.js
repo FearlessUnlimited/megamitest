@@ -1,4 +1,4 @@
-// Genera negocio.html, el archivo de estudios de Fearless, con su contenido cifrado para
+// Genera negocio.html, el archivo de estudios de Fawla, con su contenido cifrado para
 // publicarlo en un repo público. Las fuentes en texto plano viven fuera del repo (carpeta Megami):
 // - ../privado/negocio.html: la cáscara (estilos, barra superior y JS de pestañas), con las
 //   marcas <!-- protegido:inicio --> y <!-- protegido:fin -->.
@@ -85,7 +85,7 @@ function acceso(paquete) {
 <div class="acceso">
   <form id="formAcceso" autocomplete="off">
     <p class="eyebrow">Documento interno</p>
-    <h1>Estudios Fearless</h1>
+    <h1>Estudios Fawla</h1>
     <p>Ingresa la clave para ver los estudios.</p>
     <label for="clave">Clave</label>
     <input id="clave" type="password" autocomplete="current-password" required autofocus>

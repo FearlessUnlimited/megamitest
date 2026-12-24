@@ -1,11 +1,11 @@
 # Megami Sushi
 
-Propuesta de landing para Megami Sushi (Av. Alemania #6762, Valparaíso), preparada por Fearless.
+Propuesta de landing para Megami Sushi (Av. Alemania #6762, Valparaíso), preparada por Fawla.
 
 - `index.html`: landing con carta completa, armador de rolls, cambios y pedido por WhatsApp.
 - `propuesta.html`: explicación del trabajo, flujo de pedidos y lo que se puede construir después.
 - `pedidos.html`: panel interno con el registro de pedidos (requiere usuario del local).
-- `negocio.html`: estudios internos de Fearless (plan de negocio, precio del servicio y los que vengan), protegidos con clave y enlazados desde el navbar de la landing. Ver abajo.
+- `negocio.html`: estudios internos de Fawla (plan de negocio, precio del servicio y los que vengan), protegidos con clave y enlazados desde el navbar de la landing. Ver abajo.
 - `config.js`: configuración compartida (fuente de la carta, Supabase, WhatsApp, modo prueba).
 - `img/`: logo y fotos recortadas desde las láminas de la carta de Instagram.
 
